@@ -1,0 +1,9 @@
+# Security - BLOCK THESE
+config.json
+*.pickle
+*.json
+*.token
+.env
+__pycache__/
+*.py[cod]
+
